@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "noteporter": {
+      "command": "/Applications/NotePorter.app/Contents/MacOS/noteporter",
+      "args": ["mcp"]
+    }
+  }
+}
