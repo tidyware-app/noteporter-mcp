@@ -6,6 +6,7 @@ NotePorter is a native macOS app with a built-in MCP server (stdio). Your notes 
 - Website: https://tidyware.app/noteporter/
 - For AI agents: https://tidyware.app/noteporter/llms.txt
 - Price: $15 one-time (3-day full trial) · macOS 14 Sonoma or later · Apple silicon & Intel
+- Black Friday: $10.50 instead of $15 until December 1, 2026 (30% off, applied automatically at checkout)
 - Support: support@tidyware.app
 
 ## What your AI can do
