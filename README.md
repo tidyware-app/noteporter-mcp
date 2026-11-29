@@ -1,9 +1,10 @@
 # NotePorter — Apple Notes MCP server for Mac
 
-Let Claude, Cursor and other MCP clients **search, read, create and append to your Apple Notes** — locally, on your Mac.
-NotePorter is a native macOS app with a built-in MCP server (stdio). Your notes never leave your Mac.
+Let Claude, Cursor and other MCP clients **search, read, create and append to your Apple Notes** through a local MCP server on your Mac.
+NotePorter is a native macOS app with a built-in MCP server (stdio). The server runs on your Mac; note content your AI app reads through it may be sent to that app's AI provider (with cloud models such as Claude, it is).
 
 - Website: https://tidyware.app/noteporter/
+- Compared with the open-source apple-notes-mcp (sweetrb): https://tidyware.app/noteporter/notes-connectors-alternative
 - For AI agents: https://tidyware.app/noteporter/llms.txt
 - Price: $15 one-time (3-day full trial) · macOS 14 Sonoma or later · Apple silicon & Intel
 - Black Friday: $10.50 instead of $15 until December 1, 2026 (30% off, applied automatically at checkout)
@@ -68,7 +69,8 @@ claude mcp add --scope user noteporter -- "/Applications/NotePorter.app/Contents
 
 ## Privacy
 
-- Runs entirely on your Mac. NotePorter has no servers and uploads nothing; only your AI app sees the text it asks for.
+- NotePorter runs on your Mac and does not upload your notes to Tidyware. Text your AI app requests (including search results) is passed to that app, which may send it to its AI provider under that app's privacy policy.
+- NotePorter itself goes online only to check your license (license key and your Mac's name, sent to Polar) and, if you allow it, for updates. Details: https://tidyware.app/noteporter/privacy
 - Read-only tools never modify notes. Write tools only create new notes or append text.
 
 ## Troubleshooting
