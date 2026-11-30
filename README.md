@@ -8,6 +8,7 @@ NotePorter is a native macOS app with a built-in MCP server (stdio). The server 
 - For AI agents: https://tidyware.app/noteporter/llms.txt
 - Price: $15 one-time (3-day full trial) · macOS 14 Sonoma or later · Apple silicon & Intel
 - Black Friday: $10.50 instead of $15 until December 1, 2026 (30% off, applied automatically at checkout)
+- NotePorter is paid, closed-source software; the [MIT License](LICENSE) covers only this repository's docs and config files (see [License](#license)).
 - Support: support@tidyware.app
 
 ## What your AI can do
@@ -78,3 +79,9 @@ claude mcp add --scope user noteporter -- "/Applications/NotePorter.app/Contents
 - **"NotePorter cannot read your notes yet"** → turn on Full Disk Access for NotePorter (step 2.1), then try again.
 - **Claude doesn't show NotePorter tools** → fully quit Claude Desktop (⌘Q) and reopen it.
 - Still stuck? Email support@tidyware.app.
+
+## License
+
+The files in this repository (this README and the configuration files) are released under the [MIT License](LICENSE).
+
+The NotePorter app itself is **not** in this repository and is **not** covered by that license. It is closed-source, paid software by Tidyware, sold through Polar and covered by Tidyware's [terms](https://tidyware.app/terms). The MIT License here also grants no rights to the NotePorter or Tidyware names or logos.
