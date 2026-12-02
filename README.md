@@ -7,7 +7,7 @@ NotePorter is a native macOS app with a built-in MCP server (stdio). The server 
 - Compared with the open-source apple-notes-mcp (sweetrb): https://tidyware.app/noteporter/notes-connectors-alternative
 - For AI agents: https://tidyware.app/noteporter/llms.txt
 - Price: $15 one-time (3-day full trial) · macOS 14 Sonoma or later · Apple silicon & Intel
-- Black Friday: $10.50 instead of $15 until December 1, 2026 (30% off, applied automatically at checkout)
+- Bundle: all 5 Tidyware Mac apps (including NotePorter) for $39 one-time instead of $71 bought separately: https://tidyware.app/#bundle
 - NotePorter is paid, closed-source software; the [MIT License](LICENSE) covers only this repository's docs and config files (see [License](#license)).
 - Support: support@tidyware.app
 
