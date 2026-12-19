@@ -6,9 +6,9 @@ NotePorter is a native macOS app with a built-in MCP server (stdio). The server 
 - Website: https://tidyware.app/noteporter/
 - Compared with the open-source apple-notes-mcp (sweetrb): https://tidyware.app/noteporter/notes-connectors-alternative
 - For AI agents: https://tidyware.app/noteporter/llms.txt
-- Price: $9.99 one-time (3-day full trial) · macOS 14 Sonoma or later · Apple silicon & Intel
-- Tidyware Toolbox: all 5 Tidyware Mac apps (including NotePorter) for $29 one-time instead of $57.97 bought separately: https://tidyware.app/toolbox/
-- NotePorter is paid, closed-source software; the [MIT License](LICENSE) covers only this repository's docs and config files (see [License](#license)).
+- Availability: not for sale right now. The free 3-day trial download still works, and licenses bought before 18 December 2026 keep working.
+- Requirements: macOS 14 Sonoma or later · Apple silicon & Intel
+- NotePorter is closed-source software (licenses were sold until 18 December 2026; it is not for sale right now); the [MIT License](LICENSE) covers only this repository's docs and config files (see [License](#license)).
 - Support: support@tidyware.app
 
 ## What your AI can do
@@ -84,4 +84,4 @@ claude mcp add --scope user noteporter -- "/Applications/NotePorter.app/Contents
 
 The files in this repository (this README and the configuration files) are released under the [MIT License](LICENSE).
 
-The NotePorter app itself is **not** in this repository and is **not** covered by that license. It is closed-source, paid software by Tidyware, sold through Polar and covered by Tidyware's [terms](https://tidyware.app/terms). The MIT License here also grants no rights to the NotePorter or Tidyware names or logos.
+The NotePorter app itself is **not** in this repository and is **not** covered by that license. It is closed-source software by Tidyware (licenses were sold until 18 December 2026) and is covered by Tidyware's [terms](https://tidyware.app/terms). The MIT License here also grants no rights to the NotePorter or Tidyware names or logos.
